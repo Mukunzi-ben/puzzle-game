@@ -63,7 +63,7 @@ export default {
   flex-wrap: wrap;
   flex-direction: column;
   justify-content: space-between;
-  background: rgba(255, 0, 0, 0.093);
+  background: rgba(109, 4, 4, 0.86);
   margin: auto;
   padding: 20px;
 }
